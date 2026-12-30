@@ -118,3 +118,7 @@ Released GitHub dependencies; no local development replacements. Full tests and 
 v1.5.20: dependency alignment with safe v1.5.6 / crypto v1.5.11. Development uses explicit local replacements; remove before release. Public API unchanged.
 
 Release v1.5.20: verified with published dependencies and GOWORK=off; all temporary replacements have been removed. Earlier development-validation notes describe historical local checks.
+
+## v1.5.21
+
+Uses log v1.5.26 with a shared queue and ordered writes per file.
